@@ -91,5 +91,7 @@ python transform/create_gold.py
     the timestamp was stored as text instead of a number. 
     I fixed it by adding .astype(int) to convert it to a number 
     first before converting to a date. This was not suggested 
-    by AI — I had to understand the error and apply the fix.## Notes
+    by AI — I had to understand the error and apply the fix
+    
+    .## Notes
 This project was built as part of a data analytics course.
