@@ -18,6 +18,7 @@ This project follows the Bronze → Silver → Gold architecture:
 - **Bronze** — Raw API responses saved as JSON files with timestamps
 - **Silver** — Cleaned and standardized CSV files, one per source
 - **Gold** — Merged, analysis-ready dataset with derived columns
+
 - ## Project Structure
 - 
 crypto-pipeline/
@@ -107,3 +108,6 @@ streamlit run app/streamlit_app.py
   - Got a ModuleNotFoundError for statsmodels when running
     the Streamlit app. Fixed it by installing the missing 
     package with pip install statsmodels.
+
+    ## Status
+Assignment 3 and Assignment 4 are both complete!
