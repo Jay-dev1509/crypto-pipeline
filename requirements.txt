@@ -1,2 +1,7 @@
 requests
 pandas
+streamlit
+scipy
+plotly
+holidays
+statsmodels
